@@ -1,0 +1,16 @@
+{
+  "name": "qr-image",
+  "version": "1.0.0",
+  "description": "build an qr image generator for fun",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rosian",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^12.9.0",
+    "qr-image": "^3.2.0"
+  }
+}
